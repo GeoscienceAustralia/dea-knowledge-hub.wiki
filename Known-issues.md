@@ -1,0 +1,1 @@
+This is a catalogue of known issues and solutions for converting notebooks to html with `Sphinx`
