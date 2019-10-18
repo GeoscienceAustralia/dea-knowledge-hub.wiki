@@ -48,4 +48,4 @@ After rebuilding the docs, refresh the browser to see the changes.
 
 ## Known issues
 `Sphinx` has stricter behaviours around converting mark-down text in notebooks to restructured text to be displayed as html pages.
-For a list of known issues and solutions, see 
+For a list of known issues and solutions, see [known issues](https://github.com/GeoscienceAustralia/dea-docs/wiki/Known-issues)
