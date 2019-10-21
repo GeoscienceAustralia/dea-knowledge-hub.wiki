@@ -70,4 +70,34 @@ Examples
 * **Compatible with NCI** rather than **Compatible with `NCI`**
 
 ### Disappearing headers
-Some headers don't appear. No current known cause or solution.
+Headers must be initially in ascending order of `#` symbols to display correctly.
+Headers should always be directly nested: Title, then subheading, then sub-subheading, before going back up to a new sub heading. 
+There can only be one entry with the highest-level `#` heading; this is typically reserved for the notebook title.
+```
+# Title
+
+## Subheading 1
+
+### Sub-subheading 1
+
+#### Sub-sub-subheading 1
+
+## Subheading 2
+
+etc
+```
+As opposed to
+
+```
+# Title
+
+### Sub-subheading 1
+
+## Subheading 1
+
+#### Sub-sub-subheading 1
+
+## Subheading 2
+
+etc
+```
