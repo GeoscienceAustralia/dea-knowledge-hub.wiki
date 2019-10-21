@@ -36,6 +36,26 @@ My list:
 - two
 ```
 
+#### Check that sub-lists are indented by four spaces, rather than two
+```
+My list:
+
+* one
+    * two
+    * three
+* four
+```
+
+as opposed to
+```
+My list:
+
+* one
+  * two
+  * three
+* four
+```
+
 ## Text formatting
 ### Text displays strangely
 
